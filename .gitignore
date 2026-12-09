@@ -1,0 +1,51 @@
+
+# KiCad backup and temporary files
+hardware/kicad/*-backups/
+hardware/kicad/*-cache.lib
+hardware/kicad/*-rescue.lib
+hardware/kicad/*.lck
+hardware/kicad/*.bak
+hardware/kicad/*.kicad_prl
+hardware/kicad/*~
+hardware/kicad/.autosave/
+
+# KiCad local files (any directory)
+*.kicad_prl
+
+# Compiled firmware
+firmware/build/
+firmware/Debug/
+firmware/Release/
+firmware/*.hex
+firmware/*.bin
+firmware/*.elf
+firmware/*.map
+firmware/*.o
+firmware/*.obj
+firmware/*.lst
+
+# Keil uVision
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvoptx
+*.uvproj
+*.uvprojx
+*.plg
+*.tra
+*.dep
+*.crf
+*.d
+*.iex
+*.lnp
+*.m51
+*.axf
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

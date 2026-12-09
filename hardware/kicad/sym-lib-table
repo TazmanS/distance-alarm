@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "distance-alarm") (type "KiCad") (uri "D:/projects/distance-alarm/hardware/libraries/symbols/distance-alarm.kicad_sym") (options "") (descr ""))
+)
